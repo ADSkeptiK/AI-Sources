@@ -441,10 +441,10 @@ Introduction to 3D Game Programming with DirectX12
 7??  Fonts and Encoding
 #AI
 ** “Artificial Intelligence: A Modern Approach” — Stuart Russell & Peter Norvig
-** “Mathematics for Machine Learning” — Deisenroth, Faisal & Ong
-** “Hands?On Machine Learning with Scikit?Learn, Keras, and TensorFlow” — Aurélien Géron
-** “The Hundred?Page Machine Learning Book” — Andriy Burkov
-** “Deep Learning” — Ian Goodfellow, Yoshua Bengio & Aaron Courville
+** “Mathematics for Machine Learning” — Deisenroth, Faisal & Ong**
+** “Hands?On Machine Learning with Scikit?Learn, Keras, and TensorFlow” — Aurélien Géron**
+** “The Hundred?Page Machine Learning Book” — Andriy Burkov**
+** “Deep Learning” — Ian Goodfellow, Yoshua Bengio & Aaron Courville**
 ** “Pattern Recognition and Machine Learning” — Christopher M. Bishop
 ** “Machine Learning: A Probabilistic Perspective” — Kevin P. Murphy
 ** “Reinforcement Learning: An Introduction” — Sutton & Barto
@@ -460,11 +460,22 @@ Matrix Computations
 • Effective Modern C++
 • C++ Concurrency in Action
 • Optimized C++
-Machine Learning Systems
-Designing Machine Learning Systems
+Machine Learning Systems**
+Designing Machine Learning Systems__Chip Huyan
+• “AI Engineering”__ Chip Huyan
 • “Deep Learning for Coders with fastai and PyTorch” (Francois Chollet / Jeremy Howard)
 • “Transformers from Scratch” blog / GitHub repos
 • “CUDA by Example” (Jason Sanders, Edward Kandrot)
+• “Introduction to linear algebra” 
+• “Build a large language model (from scratch)”__Sebastian Raschka**
+• “Efficient Processing of Deep Neural Networks”__Vivienne sze et al
+• “Natural Language Processing with transformers”__Tunstall etall
+• “LLM Engineer’s Handbook”__Paul Luszinn & Maxim Labonne
+
+Python
+• “Deep Learning with Python” __Francois Chollet
+• “Programming PyThorch for Deep Learning”__Ian Pointer 
+
 #Job
 C++
 • Programming: Principles and Practice Using C++ – Bjarne Stroustrup
@@ -555,4 +566,12 @@ XML in a Nutshell — Elliotte Rusty Harold & W. Scott Means
 XML Pocket Reference — Simon St. Laurent
 XAML
 XAML in a Nutshell — Lorn Potter
+Math
+Thomas Calculus — George B Thomas
+3D Math Primer For Graphics and Game Development — George B Thomas
+Mathematics for Computer Graphics — George B Thomas
+Mathematical Reasoning: Writing and Proof — George B Thomas
+Princeton Companion to Mathematics — George B Thomas
+
+
 
